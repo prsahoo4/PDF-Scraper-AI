@@ -1,0 +1,10 @@
+marker-pdf
+torch
+Pillow
+tqdm
+pandas
+openpyxl
+requests
+boto3
+awscli
+matplotlib

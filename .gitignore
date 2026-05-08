@@ -1,0 +1,13 @@
+# Output
+output/
+
+# PDF input
+pdf-07May2026/
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
+
+# Test artifacts
+test_chart_comparison.png
